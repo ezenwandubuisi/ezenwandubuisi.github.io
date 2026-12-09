@@ -3,320 +3,260 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ndubuisi J. Ezenwa | Development Economics</title>
+<title>Ndubuisi J. Ezenwa</title>
 <meta name="description" content="Ndubuisi J. Ezenwa, PhD student in Public Policy at Oregon State University. Research on education policy, human capital, and poverty in Nigeria and Sub-Saharan Africa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #1f2328;
-    --muted: #5b6470;
-    --line: #e3e6ea;
-    --accent: #1d5c4d;
-    --accent-soft: #eaf2ef;
-    --bg: #fcfcfb;
+    --brown: #2b1d15;
+    --brown-2: #3b2a1f;
+    --sand: #e9dcc6;
+    --text: #2b1d15;
+    --muted: #6f6157;
+    --line: #e6e0d8;
+    --bg: #ffffff;
+    --serif: "Crimson Pro", "Iowan Old Style", Georgia, "Times New Roman", serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: "Inter", system-ui, -apple-system, sans-serif;
-    font-size: 16px;
-    line-height: 1.65;
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: var(--serif); font-size: 20px; line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
   }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--sand); outline-offset: 3px; }
+  main :focus-visible { outline-color: var(--brown); }
 
-  /* Navigation */
-  header.nav {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(252,252,251,0.95);
-    backdrop-filter: blur(6px);
-    border-bottom: 1px solid var(--line);
-  }
+  .nav { position: sticky; top: 0; z-index: 20; background: var(--brown); color: #fff; }
   .nav-inner {
-    max-width: 900px; margin: 0 auto; padding: 14px 24px;
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    max-width: 1100px; margin: 0 auto; padding: 0 32px; height: 62px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
   }
-  .nav-name { font-family: "Source Serif 4", Georgia, serif; font-weight: 700; font-size: 1.1rem; color: var(--ink); }
-  .nav-links { display: flex; gap: 22px; flex-wrap: wrap; }
-  .nav-links a { color: var(--muted); font-size: 0.93rem; font-weight: 500; }
-  .nav-links a:hover { color: var(--accent); text-decoration: none; }
+  .nav-name { font-size: 1.3rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .nav-links { display: flex; gap: 28px; overflow-x: auto; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a {
+    text-decoration: none; font-size: 1.05rem; color: rgba(255,255,255,0.8);
+    padding: 3px 0; border-bottom: 1px solid transparent; white-space: nowrap;
+  }
+  .nav-links a:hover { color: #fff; border-bottom-color: rgba(255,255,255,0.7); }
 
-  main { max-width: 900px; margin: 0 auto; padding: 0 24px 64px; }
-  section { padding: 48px 0 8px; }
-  h2 {
-    font-family: "Source Serif 4", Georgia, serif;
-    font-size: 1.6rem; font-weight: 700; margin: 0 0 20px;
-    padding-bottom: 8px; border-bottom: 2px solid var(--accent-soft);
+  .hero { background: var(--brown); color: #fff; }
+  .hero-inner {
+    max-width: 1100px; margin: 0 auto; padding: 64px 32px 80px;
+    display: grid; grid-template-columns: 280px 1fr; gap: 64px; align-items: start;
   }
-  h3 { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 30px 0 12px; font-weight: 600; }
-
-  /* Hero */
-  .hero { display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: start; padding-top: 56px; }
-  .photo {
-    width: 200px; height: 240px; border-radius: 6px; object-fit: cover;
-    background: var(--accent-soft); display: block;
+  .portrait img, .portrait .fallback {
+    width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 2px;
   }
-  .photo-fallback {
-    width: 200px; height: 240px; border-radius: 6px; background: var(--accent-soft);
+  .portrait .fallback {
     display: none; align-items: center; justify-content: center;
-    font-family: "Source Serif 4", Georgia, serif; font-size: 3rem; color: var(--accent); font-weight: 700;
+    background: var(--brown-2); font-size: 4rem; color: var(--sand);
   }
-  h1 { font-family: "Source Serif 4", Georgia, serif; font-size: 2.3rem; line-height: 1.15; margin: 0 0 6px; }
-  .role { color: var(--muted); margin: 0 0 18px; font-size: 1.02rem; }
-  .bio p { margin: 0 0 14px; }
-  .bio p.lead {
-    font-family: "Source Serif 4", Georgia, serif; font-style: italic; font-weight: 600;
-    font-size: 1.7rem; color: var(--accent); margin: 4px 0 8px; line-height: 1.2;
+  .who h1 { font-weight: 600; font-size: clamp(2.4rem, 4.4vw, 3.4rem); line-height: 1.05; margin: 0 0 8px; }
+  .who .role { margin: 0; color: rgba(255,255,255,0.78); font-size: 1.15rem; }
+  .question {
+    font-style: italic; font-weight: 400; color: var(--sand);
+    font-size: clamp(3rem, 7vw, 5.2rem); line-height: 1; margin: 40px 0 22px;
   }
-  .buttons { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+  .story { max-width: 60ch; }
+  .story p { margin: 0 0 16px; color: rgba(255,255,255,0.92); font-size: 1.15rem; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .btn {
-    display: inline-block; padding: 8px 16px; border-radius: 4px; font-size: 0.9rem; font-weight: 500;
-    border: 1px solid var(--accent); color: var(--accent);
+    display: inline-block; text-decoration: none; font-size: 1.05rem; font-weight: 600;
+    padding: 9px 20px; border-radius: 2px; border: 1px solid rgba(255,255,255,0.55); color: #fff;
   }
-  .btn.primary { background: var(--accent); color: #fff; }
-  .btn:hover { text-decoration: none; opacity: 0.88; }
-  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 8px; }
-  .facts ul { margin: 0; padding-left: 18px; }
-  .facts li { margin-bottom: 4px; }
+  .btn:hover { background: rgba(255,255,255,0.08); border-color: #fff; }
+  .btn.solid { background: #fff; color: var(--brown); border-color: #fff; }
+  .btn.solid:hover { background: var(--sand); border-color: var(--sand); }
 
-  /* Papers */
-  .paper { padding: 18px 0; border-bottom: 1px solid var(--line); }
+  main { max-width: 1100px; margin: 0 auto; padding: 0 32px 40px; }
+  section.block {
+    display: grid; grid-template-columns: 230px 1fr; gap: 48px;
+    padding: 68px 0; border-top: 1px solid var(--line);
+  }
+  section.block:first-of-type { border-top: none; }
+  .block > h2 {
+    font-weight: 600; color: var(--brown); font-size: 2.3rem; line-height: 1.05; margin: 0;
+    position: sticky; top: 92px; align-self: start;
+  }
+  .sub { font-size: 1.2rem; font-weight: 700; color: var(--brown); margin: 0 0 6px; }
+  .group-note { color: var(--muted); font-style: italic; margin: 0 0 6px; }
+  .group + .group { margin-top: 44px; }
+  .lede { margin: 0; max-width: 64ch; }
+
+  .focus { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .focus ul { list-style: none; margin: 0; padding: 0; }
+  .focus li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .focus li:last-child { border-bottom: none; }
+  .focus li span { display: block; color: var(--muted); font-size: 0.92em; }
+  .focus li.edu { display: flex; align-items: center; gap: 16px; }
+  .focus li.edu img { width: 46px; height: 46px; object-fit: contain; flex: none; }
+
+  .paper { display: grid; grid-template-columns: 64px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); }
   .paper:last-child { border-bottom: none; }
-  .paper-title { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 1.12rem; margin: 0 0 4px; }
-  .paper-meta { color: var(--muted); font-size: 0.94rem; margin: 0; }
-  .paper-meta em { color: var(--ink); }
-  .paper p.desc { margin: 8px 0 0; font-size: 0.95rem; }
-  .tag {
-    display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.03em;
-    padding: 2px 8px; border-radius: 3px; background: var(--accent-soft); color: var(--accent);
-    margin-right: 6px; vertical-align: middle;
+  .paper .yr { font-size: 1.35rem; color: var(--muted); line-height: 1.25; }
+  .paper h4 { margin: 0 0 6px; font-weight: 400; font-size: 1.5rem; line-height: 1.25; color: var(--brown); }
+  .paper h4 a {
+    text-decoration: underline; text-decoration-color: rgba(43,29,21,0.28);
+    text-decoration-thickness: 1px; text-underline-offset: 4px;
   }
-  .me { font-weight: 600; color: var(--ink); }
+  .paper h4 a:hover { text-decoration-color: var(--brown); }
+  .paper p { margin: 0; color: var(--muted); font-size: 1.02rem; }
+  .paper p em { color: var(--text); }
+  .me { color: var(--text); font-weight: 700; }
 
-  /* Lists */
-  .item { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--line); }
-  .item:last-child { border-bottom: none; }
-  .item .when { color: var(--muted); font-size: 0.92rem; }
-  .item .what strong { display: block; }
-  .item .what span { color: var(--muted); font-size: 0.94rem; }
+  .row { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .row:last-child { border-bottom: none; }
+  .row .when { color: var(--muted); }
+  .row strong { display: block; font-weight: 600; }
+  .row span.d { color: var(--muted); }
+  .row a { text-underline-offset: 3px; text-decoration-color: rgba(43,29,21,0.35); }
 
-  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.88rem; text-align: center; padding: 28px 24px; }
+  .contact p { margin: 0 0 6px; }
+  .contact a { font-weight: 600; text-underline-offset: 3px; }
 
-  @media (max-width: 700px) {
-    .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 36px; }
-    .photo, .photo-fallback { width: 150px; height: 180px; }
-    h1 { font-size: 1.9rem; }
-    .facts { grid-template-columns: 1fr; }
-    .item { grid-template-columns: 1fr; gap: 2px; }
-    .nav-links { gap: 14px; }
+  footer { background: var(--brown); color: rgba(255,255,255,0.7); font-size: 1rem; }
+  footer div { max-width: 1100px; margin: 0 auto; padding: 24px 32px; }
+
+  @media (max-width: 860px) {
+    body { font-size: 19px; }
+    .hero-inner { grid-template-columns: 1fr; gap: 32px; padding: 40px 22px 60px; }
+    .portrait { width: 190px; }
+    .question { margin-top: 26px; }
+    main { padding: 0 22px 32px; }
+    section.block { grid-template-columns: 1fr; gap: 22px; padding: 50px 0; }
+    .block > h2 { position: static; font-size: 2.1rem; }
+    .focus { grid-template-columns: 1fr; gap: 28px; }
+    .nav-inner { padding: 0 22px; }
     .nav-name { display: none; }
   }
+  @media (max-width: 520px) {
+    .paper, .row { grid-template-columns: 1fr; gap: 2px; }
+    .paper h4 { font-size: 1.3rem; }
+    .nav-links { gap: 18px; }
+    .nav-links a { font-size: 1rem; }
+  }
+
+  .nav-links a[aria-current="page"] { color: #fff; border-bottom-color: var(--sand); }
+  .page-head { background: var(--brown); color: #fff; }
+  .page-head div { max-width: 1100px; margin: 0 auto; padding: 56px 32px 52px; }
+  .page-head h1 { margin: 0; font-weight: 600; font-size: clamp(2.6rem, 5vw, 3.6rem); line-height: 1.05; }
+  .page-head p { margin: 10px 0 0; color: rgba(255,255,255,0.78); font-size: 1.15rem; max-width: 60ch; }
+  .page-head a { color: #fff; }
+  .more { margin: 22px 0 0; }
+  .more a { font-weight: 600; text-underline-offset: 4px; text-decoration-color: rgba(43,29,21,0.35); }
+  @media (max-width: 860px) { .page-head div { padding: 40px 22px 38px; } }
 </style>
 </head>
 <body>
 
 <header class="nav">
   <div class="nav-inner">
-    <a class="nav-name" href="#home">Ndubuisi J. Ezenwa</a>
-    <nav class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#research">Research</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#experience">Experience</a>
-      <a href="#awards">Awards</a>
-      <a href="Ezenwa_CV%20(3).pdf">CV</a>
+    <a class="nav-name" href="index.html">Ndubuisi J. Ezenwa</a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="research.html">Research</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="cv.html">CV</a>
     </nav>
   </div>
 </header>
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="portrait">
+      <img src="photo.jpg" alt="Portrait of Ndubuisi J. Ezenwa"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="fallback">NE</div>
+    </div>
+
+    <div>
+      <div class="who">
+        <h1>Ndubuisi J. Ezenwa</h1>
+        <p class="role">PhD Student in Public Policy (Economics), Oregon State University</p>
+      </div>
+
+      <p class="question">So what?</p>
+
+      <div class="story">
+        <p>I trained as an economist and began my research career in finance, publishing on corporate governance and the pricing of mergers and acquisitions. The work was rigorous, yet I kept asking what it changed for ordinary people. That question brought me to public policy.</p>
+        <p>I now study education and human capital policy in Sub-Saharan Africa, with a focus on Nigeria. My research asks what large public programs, from free schooling reforms to teacher accountability policies, actually deliver for learning, earnings, and household welfare. I use quasi-experimental designs and large household surveys to inform decisions about where governments and development partners spend scarce public money.</p>
+      </div>
+
+      <div class="actions">
+        <a class="btn solid" href="Ezenwa_CV%20(3).pdf">Download CV</a>
+        <a class="btn" href="mailto:ezenwan@oregonstate.edu">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/ezenwa-ndubuisi/">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <main>
 
-  <!-- HOME -->
-  <section id="home" class="hero">
-    <div>
-      <!-- Save your headshot as photo.jpg in the same folder. Initials show until then. -->
-      <img class="photo" src="photo.jpg" alt="Ndubuisi J. Ezenwa"
-           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-      <div class="photo-fallback">NE</div>
-    </div>
-    <div>
-      <h1>Ndubuisi J. Ezenwa</h1>
-      <p class="role">PhD Student in Public Policy (Economic Policy Track)<br>School of Public Policy, Oregon State University</p>
-      <div class="bio">
-        <p class="lead">So what?</p>
-        <p>That question followed me through every paper I finished. I was trained in economics and finance, and I had learned to measure what markets reward. I had not yet asked what any of it meant for people far from those markets.</p>
-        <p>In Nigeria, children can spend years in school and still struggle to read. A mother's education can shape whether her children stay healthy, learn, and find work. These are returns too. They just never appear on a balance sheet. I turned to public policy to measure them.</p>
-        <p>My research puts one plain test to public programs in Sub-Saharan Africa. Do they deliver what they promise for learning, earnings, and household well-being?</p>
-        <p>My dissertation evaluates the long-run welfare effects of Nigeria's Universal Primary Education (1976) and Universal Basic Education (1999) reforms. It also uses the cutoff of Kaduna State's 2017 teacher competency test to estimate how the dismissal of primary school teachers affected children's learning.</p>
-      </div>
-      <div class="buttons">
-        <a class="btn primary" href="Ezenwa_CV%20(3).pdf">Curriculum Vitae</a>
-        <a class="btn" href="mailto:ezenwan@oregonstate.edu">Email</a>
-        <a class="btn" href="https://www.linkedin.com/in/ezenwa-ndubuisi/">LinkedIn</a>
-        <!-- <a class="btn" href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a> -->
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:28px">
-    <div class="facts">
+  <section class="block" id="focus">
+    <h2>Focus</h2>
+    <div class="focus">
       <div>
-        <h3>Policy Interests</h3>
+        <p class="sub">Policy interests</p>
         <ul>
-          <li>Education Policy</li>
-          <li>Human Capital</li>
-          <li>Poverty and Well-being</li>
-          <li>Program Evaluation</li>
+          <li>Education policy</li>
+          <li>Human capital</li>
+          <li>Poverty and well-being</li>
+          <li>Program evaluation</li>
         </ul>
       </div>
       <div>
-        <h3>Education</h3>
+        <p class="sub">Education</p>
         <ul>
-          <li>PhD, Public Policy, Oregon State University (2025 to present)</li>
-          <li>Master of Development Practice, Auburn University (2025)</li>
-          <li>Visiting Scholar, TU Dublin (2024)</li>
-          <li>MSc, Finance and Credit, Higher School of Economics, Moscow (2023)</li>
-          <li>BSc, Economics, Alex Ekwueme Federal University (2018)</li>
+          <li class="edu"><img src="logo-osu.png" alt="Oregon State University logo" onerror="this.remove()"><div>PhD, Public Policy<span>Oregon State University, 2025 to present</span></div></li>
+          <li class="edu"><img src="logo-auburn.png" alt="Auburn University logo" onerror="this.remove()"><div>Master of Development Practice<span>Auburn University, 2025</span></div></li>
+          <li class="edu"><img src="logo-tudublin.png" alt="TU Dublin logo" onerror="this.remove()"><div>Visiting Scholar<span>TU Dublin, 2024</span></div></li>
+          <li class="edu"><img src="logo-hse.png" alt="Higher School of Economics logo" onerror="this.remove()"><div>MSc, Finance and Credit<span>Higher School of Economics, Moscow, 2023</span></div></li>
+          <li class="edu"><img src="logo-aefunai.png" alt="Alex Ekwueme Federal University logo" onerror="this.remove()"><div>BSc, Economics<span>Alex Ekwueme Federal University, 2018</span></div></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <!-- RESEARCH -->
-  <section id="research">
-    <h2>Research</h2>
-
-    <h3>Working Papers</h3>
-    <div class="paper">
-      <p class="paper-title">Schooling Without Earnings: Education Reforms and Labour-Market Outcomes in Nigeria</p>
-      <p class="paper-meta">with Tobi E. Oladiran</p>
-      <p class="paper-meta"><a class="tag" href="https://tobioladiran.com/files/Schooling_Without_Earnings_Ndubuisi_Oladiran.pdf">Draft</a></p>
-    </div>
-    <div class="paper">
-      <p class="paper-title">Who Teaches the Teachers? Competency Thresholds, Mass Dismissal, and Learning Outcomes in Nigeria: A Regression Discontinuity Design</p>
-      <p class="paper-meta">Working paper</p>
-    </div>
-
-    <h3>Publications</h3>
-    <p class="paper-meta" style="margin-bottom:4px"><em>Corporate Governance and Finance</em></p>
-    <div class="paper">
-      <p class="paper-title">Material ESG Performance and Bid Premium in Merger and Acquisition Deals</p>
-      <p class="paper-meta"><span class="me">Ezenwa, N. J.</span>, Adekunle, I., &amp; Maialeh, R. (2026).
-        <em>International Journal of Finance &amp; Economics</em>, 31(2), 2376–2395.</p>
-      <p class="paper-meta"><a class="tag" href="https://doi.org/10.1002/ijfe.70049">Journal</a></p>
-    </div>
-    <div class="paper">
-      <p class="paper-title">Effect of Target Firms' ESG Rating on Bid Premiums in M&amp;A Deals</p>
-      <p class="paper-meta"><span class="me">Ezenwa, N. J.</span>, &amp; Grigorieva, S. (2025).
-        <em>SN Business &amp; Economics</em>, 5, Article 210.</p>
-      <p class="paper-meta"><a class="tag" href="https://doi.org/10.1007/s43546-025-00943-3">Journal</a></p>
-    </div>
-
-    <p class="paper-meta" style="margin:22px 0 4px"><em>Energy and Economic Policy</em></p>
-    <div class="paper">
-      <p class="paper-title">Renewable Energy and Inclusive Economic Development: An African Case Study</p>
-      <p class="paper-meta">Yuni, D. N., <span class="me">Ezenwa, N.</span>, Urama, N. E., Tingum, E. N., &amp; Mohlori-Sepamo, K. (2023).
-        <em>International Journal of Sustainable Energy Planning and Management</em>, 39, 23–35.</p>
-      <p class="paper-meta"><a class="tag" href="https://doi.org/10.54337/ijsepm.7413">Journal</a></p>
-    </div>
-    <div class="paper">
-      <p class="paper-title">Catalysts of Economic Welfare in Africa: A Cross-Sectional Autoregressive Distributed Lag Approach</p>
-      <p class="paper-meta">Kuti, A. O., Aderogba, T. A., <span class="me">Ezenwa, N. J.</span>, &amp; Quadri, R. A. (2023).
-        <em>Acta Universitatis Sapientiae, Economics and Business</em>, 11(1), 18–41.</p>
-      <p class="paper-meta"><a class="tag" href="https://doi.org/10.2478/auseb-2023-0002">Journal</a></p>
-    </div>
-    <div class="paper">
-      <p class="paper-title">Effect of the Nigerian Stock Exchange on Economic Growth in Nigeria: Perspectives from Local Investors</p>
-      <p class="paper-meta">Eze, C. C., <span class="me">Ezenwa, N. J.</span>, &amp; Chikezie, C. (2019).
-        <em>Nigerian Journal of Agricultural Economics</em>, 10(1), 18–28.</p>
-      <p class="paper-meta"><a class="tag" href="https://doi.org/10.22004/ag.econ.309943">Journal</a></p>
+  <section class="block" id="current">
+    <h2>Current work</h2>
+    <div>
+      <p class="lede">My dissertation evaluates the long-run welfare effects of Nigeria's Universal Primary Education (1976) and Universal Basic Education (1999) reforms, and uses the cutoff of Kaduna State's 2017 teacher competency test to estimate how the dismissal of primary school teachers affected children's learning.</p>
+      <article class="paper" style="margin-top:18px">
+        <div class="yr">2026</div>
+        <div>
+          <h4><a href="https://tobioladiran.com/files/Schooling_Without_Earnings_Ndubuisi_Oladiran.pdf">Schooling Without Earnings: Education Reforms and Labour-Market Outcomes in Nigeria</a></h4>
+          <p>with Tobi E. Oladiran</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="yr">2026</div>
+        <div>
+          <h4>Who Teaches the Teachers? Competency Thresholds, Mass Dismissal, and Learning Outcomes in Nigeria: A Regression Discontinuity Design</h4>
+          <p>Working paper</p>
+        </div>
+      </article>
+      <p class="more"><a href="research.html">See all research and publications</a></p>
     </div>
   </section>
 
-  <!-- TEACHING -->
-  <section id="teaching">
-    <h2>Teaching</h2>
-    <h3>Oregon State University</h3>
-    <div class="item">
-      <div class="when">Fall 2026</div>
-      <div class="what"><strong>Politics in Developing Nations (PS 345)</strong><span>Instructor</span></div>
-    </div>
-    <div class="item">
-      <div class="when">Summer 2026</div>
-      <div class="what"><strong>Principles of Microeconomics (ECON 201)</strong><span>Instructor</span></div>
-    </div>
-    <div class="item">
-      <div class="when">Spring 2026</div>
-      <div class="what"><strong>Introduction to Econometrics (ECON 424)</strong><span>Teaching Assistant</span></div>
-    </div>
-    <div class="item">
-      <div class="when">Winter 2026</div>
-      <div class="what"><strong>Intermediate Microeconomics (ECON 311)</strong><span>Teaching Assistant</span></div>
-    </div>
-    <div class="item">
-      <div class="when">Fall 2025</div>
-      <div class="what"><strong>Labor Economics &amp; Social Policy (ECON 480)</strong><span>Teaching Assistant</span></div>
-    </div>
-    <h3>Earlier Teaching</h3>
-    <div class="item">
-      <div class="when">2024–2025</div>
-      <div class="what"><strong>Global Studies in Human Sciences</strong><span>Teaching Assistant, Auburn University</span></div>
-    </div>
-    <div class="item">
-      <div class="when">2022–2023</div>
-      <div class="what"><strong>Advanced-Level Econometrics</strong><span>Teaching Assistant, Higher School of Economics, Moscow</span></div>
-    </div>
-    <div class="item">
-      <div class="when">2018–2019</div>
-      <div class="what"><strong>Secondary School Instructor</strong><span>Federal Government College, Sokoto State, Nigeria (National Youth Service Corps)</span></div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <h2>Policy Research Experience</h2>
-    <div class="item">
-      <div class="when">Jun–Oct 2026</div>
-      <div class="what"><strong>Graduate Project Assistant, Battery Energy Storage System Siting Study</strong><span>School of Public Policy, Oregon State University (PIs: Hilary Boudet and Shawn Hazboun). Sloan Foundation funded, multi-university study of community response to energy storage siting in Oregon, California, and Idaho. Led the systematic literature review and bibliometric analysis.</span></div>
-    </div>
-    <div class="item">
-      <div class="when">2024–2025</div>
-      <div class="what"><strong>Economic Development Intern</strong><span>Walker Area Community Foundation and Regional Planning Commission of Greater Birmingham, Alabama. Industry analysis for Walker County's 10-Year Economic Development Strategic Plan and county-level poverty analysis.</span></div>
-    </div>
-    <div class="item">
-      <div class="when">2020–2021</div>
-      <div class="what"><strong>Commercial Analyst</strong><span>Traction Ventures Partners (Traction Apps), Lagos, Nigeria</span></div>
-    </div>
-  </section>
-
-  <!-- AWARDS & SERVICE -->
-  <section id="awards">
-    <h2>Awards and Service</h2>
-    <h3>Selected Awards</h3>
-    <div class="item"><div class="when">2025</div><div class="what"><strong><a href="https://graduate.auburn.edu/current-students/programs-awards/oma-winners.php">Outstanding Master's Student Award</a></strong><span>Auburn University</span></div></div>
-    <div class="item"><div class="when">2024</div><div class="what"><strong>Winner, <a href="https://www.unsdsn.org/news/harnessing-mdp-talent-for-global-action-highlights-from-the-global-mdp-challenge-2024/">Global Master of Development Practice Challenge</a></strong></div></div>
-    <div class="item"><div class="when">2024</div><div class="what"><strong>Farm Journal Foundation Student Fellowship</strong></div></div>
-    <div class="item"><div class="when">2023</div><div class="what"><strong><a href="https://economics.hse.ru/io/news/882327893.html">Best Research Paper in Finance</a></strong><span>Higher School of Economics, Moscow</span></div></div>
-    <div class="item"><div class="when">2022</div><div class="what"><strong>Econometrics Graduate Teaching Assistant Award</strong><span>Higher School of Economics, Moscow</span></div></div>
-    <h3>Service</h3>
-    <p style="margin:0">Reviewer for <em>Applied Economics</em>, <em>SN Business &amp; Economics</em>, and <em>African Journal of Social Sciences and Management</em>. Member, World Economics Association.</p>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
+  <section class="block contact" id="contact">
     <h2>Contact</h2>
-    <p style="margin:0">School of Public Policy, Bexell Hall 100 S<br>Oregon State University, Corvallis, OR 97331<br>
-      <a href="mailto:ezenwan@oregonstate.edu">ezenwan@oregonstate.edu</a></p>
+    <div>
+      <p><a href="mailto:ezenwan@oregonstate.edu">ezenwan@oregonstate.edu</a></p>
+      <p>School of Public Policy, Bexell Hall 100 S<br>Oregon State University, Corvallis, OR 97331</p>
+    </div>
   </section>
 
 </main>
 
-<footer>© <span id="yr">2026</span> Ndubuisi J. Ezenwa · ezenwandubuisi.com</footer>
+<footer><div>© <span id="yr">2026</span> Ndubuisi J. Ezenwa</div></footer>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>
