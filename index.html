@@ -5,9 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ndubuisi J. Ezenwa</title>
 <meta name="description" content="Ndubuisi J. Ezenwa, Ph.D. student in Public Policy at Oregon State University. Research on education policy, human capital, and poverty in Nigeria and Sub-Saharan Africa.">
+<meta name="theme-color" content="#2b1d15">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ndubuisi J. Ezenwa">
+<meta property="og:title" content="Ndubuisi J. Ezenwa">
+<meta property="og:description" content="Quasi-experimental research on human capital policy in Africa and around the world.">
+<meta property="og:image" content="https://ezenwandubuisi.com/photo.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Gloock&display=swap" rel="stylesheet">
 <style>
   :root {
     --brown: #2b1d15;
@@ -152,6 +160,87 @@
   .more { margin: 22px 0 0; }
   .more a { font-weight: 600; text-underline-offset: 4px; text-decoration-color: rgba(43,29,21,0.35); }
   @media (max-width: 860px) { .page-head div { padding: 40px 22px 38px; } }
+
+  ::selection { background: var(--sand); color: var(--brown); }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  .yr, .when, .date { font-variant-numeric: tabular-nums; }
+  .nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; }
+  a, .btn { transition: color .15s ease, border-color .15s ease, background-color .15s ease, text-decoration-color .15s ease; }
+  .btn:active { transform: translateY(1px); }
+  @media (prefers-reduced-motion: reduce) { a, .btn { transition: none; } .btn:active { transform: none; } }
+  section.block { border-top: none; padding: 80px 0; }
+  .circled { position: relative; display: inline-block; font-weight: 700; letter-spacing: 0.02em; padding: 0 0.2em; white-space: nowrap; }
+  .circled svg { position: absolute; left: -0.35em; top: -0.45em; width: calc(100% + 0.7em); height: calc(100% + 0.9em); overflow: visible; pointer-events: none; }
+  .circled path { fill: none; stroke: var(--sand); stroke-width: 2.2; stroke-linecap: round; }
+  footer .foot { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; justify-content: space-between; }
+  footer a { color: #fff; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,0.4); }
+  footer .foot-links { display: flex; gap: 22px; flex-wrap: wrap; }
+  footer .foot-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* ---- Redesign layer ---- */
+  :root { --teal: #1d5c58; --stone: #eef1f0; --display: "Gloock", "Iowan Old Style", Georgia, serif; }
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 220ms; }
+
+  .nav { border-bottom: 1px solid rgba(233,220,198,0.14); }
+  .nav-name { font-family: var(--display); font-weight: 400; font-size: 1.35rem; letter-spacing: 0.01em; }
+  .nav-links a { position: relative; border-bottom: none; }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 8px; height: 1.5px; background: var(--sand);
+    transform: scaleX(0); transform-origin: left; transition: transform 220ms ease;
+  }
+  .nav-links a:hover::after, .nav-links a[aria-current="page"]::after { transform: scaleX(1); }
+
+  .who h1, .page-head h1, .block > h2 { font-family: var(--display); font-weight: 400; letter-spacing: -0.01em; }
+  .who h1 { font-size: clamp(3rem, 6.2vw, 5.4rem); line-height: 0.98; margin-bottom: 14px; }
+  .who .role { font-size: 1.2rem; color: var(--sand); }
+  .hero-inner { grid-template-columns: 340px 1fr; gap: 72px; padding-top: 80px; padding-bottom: 96px; }
+  .portrait img, .portrait .fallback { border-radius: 3px; box-shadow: 0 0 0 1px rgba(233,220,198,0.18); }
+  .story p { font-size: 1.2rem; line-height: 1.62; }
+  .story strong { color: var(--sand); font-weight: 700; }
+
+  .page-head div { padding-top: 76px; padding-bottom: 64px; }
+  .page-head h1 { font-size: clamp(3rem, 6vw, 4.8rem); line-height: 1; }
+  .page-head p { color: var(--sand); font-size: 1.2rem; margin-top: 14px; }
+
+  main { max-width: none; padding: 0; }
+  section.block { max-width: 1100px; margin: 0 auto; padding: 88px 32px; }
+  .band { background: var(--stone); }
+  .block > h2 { font-size: 2.6rem; }
+
+  .paper { padding: 22px 16px; margin: 0 -16px; border-radius: 3px; transition: background-color 200ms ease; }
+  .paper:hover { background: rgba(29,92,88,0.06); }
+  .band .paper:hover { background: #ffffff; }
+  .paper h4 a { text-decoration-color: rgba(43,29,21,0.22); }
+  .paper:hover h4 a { color: var(--teal); text-decoration-color: var(--teal); }
+  .paper .yr { transition: color 200ms ease; }
+  .paper:hover .yr { color: var(--teal); }
+  .more a, .lede a, .row a { color: var(--brown); }
+  .more a:hover, .row a:hover, .contact a:hover { color: var(--teal); text-decoration-color: var(--teal); }
+  .row { transition: background-color 200ms ease; }
+
+  footer { border-top: 1px solid rgba(233,220,198,0.14); }
+  footer div { padding-top: 34px; padding-bottom: 34px; }
+
+  /* one orchestrated entrance on load */
+  @media (prefers-reduced-motion: no-preference) {
+    .rise { animation: rise 380ms cubic-bezier(.2,.7,.2,1) both; }
+    .rise.d1 { animation-delay: 60ms; } .rise.d2 { animation-delay: 120ms; } .rise.d3 { animation-delay: 180ms; } .rise.d4 { animation-delay: 240ms; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    .circled path { stroke-dasharray: 260; stroke-dashoffset: 260; animation: draw 400ms ease-out 900ms forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    @view-transition { navigation: none; }
+    .nav-links a::after, .paper, .row, .paper .yr { transition: none; }
+  }
+  @media (max-width: 860px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 32px; padding-top: 40px; }
+    section.block { padding: 60px 22px; }
+    .paper { margin: 0 -10px; padding: 18px 10px; }
+  }
 </style>
 </head>
 <body>
@@ -170,23 +259,23 @@
 </header>
 <section class="hero" id="top">
   <div class="hero-inner">
-    <div class="portrait">
-      <img src="photo.jpg" alt="Portrait of Ndubuisi J. Ezenwa"
+    <div class="portrait rise d2">
+      <img src="photo.jpg" width="800" height="1000" alt="Portrait of Ndubuisi J. Ezenwa"
            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
       <div class="fallback">NE</div>
     </div>
 
     <div>
-      <div class="who">
+      <div class="who rise">
         <h1>Ndubuisi J. Ezenwa</h1>
         <p class="role">Ph.D. Student in Public Policy (Economics Track), Oregon State University</p>
       </div>
 
-      <div class="story">
-        <p>My research uses quasi-experimental designs to estimate what human capital policies and institutional environments in Africa and around the world deliver for learning, earnings, and human welfare. I am a Ph.D. student in Public Policy (Economics Track) at Oregon State University, and the question behind my work has followed me from a secondary school classroom, where I taught during national service in Nigeria, through my training in economics and finance. My training in economics and finance equipped me with the econometric tools of causal inference, which I first applied to firm-level questions in corporate sustainability, whilst also publishing on economic welfare and economic development in Africa. However rigorous the paper, I could not get past two words. SO WHAT? The answers that mattered most lay outside markets, in whether the resources societies invest in people actually change their lives. That conviction led me to step away from finance, first into development practice, which focused on program design, delivery, and evaluation, and then into policy science, carrying with me the rigor of economics and turning it toward <strong>people</strong>. My dissertation takes up that question through the long-run effects of a national free basic education reform. My goal is evidence rigorous enough to change where public money goes.</p>
+      <div class="story rise d1">
+        <p>My research uses quasi-experimental designs to estimate what human capital policies and institutional environments in Africa and around the world deliver for learning, earnings, and human welfare. I am a Ph.D. student in Public Policy (Economics Track) at Oregon State University, and the question behind my work has followed me from a secondary school classroom, where I taught during national service in Nigeria, through my training in economics and finance. My training in economics and finance equipped me with the econometric tools of causal inference, which I first applied to firm-level questions in corporate sustainability, whilst also publishing on economic welfare and economic development in Africa. However rigorous the paper, I could not get past two words. <span class="circled">SO WHAT?<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M8 22 C 6 8, 40 3, 62 5 C 86 7, 97 14, 94 24 C 90 35, 55 38, 30 36 C 12 34, 3 28, 10 16 C 14 11, 22 8, 30 7"/></svg></span> The answers that mattered most lay outside markets, in whether the resources societies invest in people actually change their lives. That conviction led me to step away from finance, first into development practice, which focused on program design, delivery, and evaluation, and then into policy science, carrying with me the rigor of economics and turning it toward <strong>people</strong>. My dissertation takes up that question through the long-run effects of a national free basic education reform. My goal is evidence rigorous enough to change where public money goes.</p>
       </div>
 
-      <div class="actions">
+      <div class="actions rise d3">
         <a class="btn solid" href="Ezenwa_CV%20(3).pdf">Download CV</a>
         <a class="btn" href="mailto:ezenwan@oregonstate.edu">Email</a>
         <a class="btn" href="https://www.linkedin.com/in/ezenwa-ndubuisi/">LinkedIn</a>
@@ -223,7 +312,7 @@
     </div>
   </section>
 
-  <section class="block" id="current">
+  <div class="band"><section class="block" id="current">
     <h2>Current work</h2>
     <div>
       <p class="lede">The first paper of my dissertation evaluates the long-run labour market and welfare effects of Nigeria's 1999 Universal Basic Education reform.</p>
@@ -250,7 +339,7 @@
       </article>
       <p class="more"><a href="research.html">See all research and publications</a></p>
     </div>
-  </section>
+  </section></div>
 
   <section class="block contact" id="contact">
     <h2>Contact</h2>
@@ -262,7 +351,10 @@
 
 </main>
 
-<footer><div>© <span id="yr">2026</span> Ndubuisi J. Ezenwa</div></footer>
+<footer><div class="foot">
+  <span>© <span id="yr">2026</span> Ndubuisi J. Ezenwa, Oregon State University</span>
+  <span class="foot-links"><a href="mailto:ezenwan@oregonstate.edu">ezenwan@oregonstate.edu</a><a href="https://www.linkedin.com/in/ezenwa-ndubuisi/">LinkedIn</a><a href="Ezenwa_CV%20(3).pdf">CV (PDF)</a></span>
+</div></footer>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>

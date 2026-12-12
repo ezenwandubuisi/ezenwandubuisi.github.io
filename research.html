@@ -5,9 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research | Ndubuisi J. Ezenwa</title>
 <meta name="description" content="Ndubuisi J. Ezenwa, Ph.D. student in Public Policy at Oregon State University. Research on education policy, human capital, and poverty in Nigeria and Sub-Saharan Africa.">
+<meta name="theme-color" content="#2b1d15">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ndubuisi J. Ezenwa">
+<meta property="og:title" content="Ndubuisi J. Ezenwa">
+<meta property="og:description" content="Quasi-experimental research on human capital policy in Africa and around the world.">
+<meta property="og:image" content="https://ezenwandubuisi.com/photo.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Gloock&display=swap" rel="stylesheet">
 <style>
   :root {
     --brown: #2b1d15;
@@ -152,6 +160,106 @@
   .more { margin: 22px 0 0; }
   .more a { font-weight: 600; text-underline-offset: 4px; text-decoration-color: rgba(43,29,21,0.35); }
   @media (max-width: 860px) { .page-head div { padding: 40px 22px 38px; } }
+
+  ::selection { background: var(--sand); color: var(--brown); }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  .yr, .when, .date { font-variant-numeric: tabular-nums; }
+  .nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; }
+  a, .btn { transition: color .15s ease, border-color .15s ease, background-color .15s ease, text-decoration-color .15s ease; }
+  .btn:active { transform: translateY(1px); }
+  @media (prefers-reduced-motion: reduce) { a, .btn { transition: none; } .btn:active { transform: none; } }
+  section.block { border-top: none; padding: 80px 0; }
+  .circled { position: relative; display: inline-block; font-weight: 700; letter-spacing: 0.02em; padding: 0 0.2em; white-space: nowrap; }
+  .circled svg { position: absolute; left: -0.35em; top: -0.45em; width: calc(100% + 0.7em); height: calc(100% + 0.9em); overflow: visible; pointer-events: none; }
+  .circled path { fill: none; stroke: var(--sand); stroke-width: 2.2; stroke-linecap: round; }
+  footer .foot { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; justify-content: space-between; }
+  footer a { color: #fff; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,0.4); }
+  footer .foot-links { display: flex; gap: 22px; flex-wrap: wrap; }
+  footer .foot-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* ---- Redesign layer ---- */
+  :root { --teal: #1d5c58; --stone: #eef1f0; --display: "Gloock", "Iowan Old Style", Georgia, serif; }
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 220ms; }
+
+  .nav { border-bottom: 1px solid rgba(233,220,198,0.14); }
+  .nav-name { font-family: var(--display); font-weight: 400; font-size: 1.35rem; letter-spacing: 0.01em; }
+  .nav-links a { position: relative; border-bottom: none; }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 8px; height: 1.5px; background: var(--sand);
+    transform: scaleX(0); transform-origin: left; transition: transform 220ms ease;
+  }
+  .nav-links a:hover::after, .nav-links a[aria-current="page"]::after { transform: scaleX(1); }
+
+  .who h1, .page-head h1, .block > h2 { font-family: var(--display); font-weight: 400; letter-spacing: -0.01em; }
+  .who h1 { font-size: clamp(3rem, 6.2vw, 5.4rem); line-height: 0.98; margin-bottom: 14px; }
+  .who .role { font-size: 1.2rem; color: var(--sand); }
+  .hero-inner { grid-template-columns: 340px 1fr; gap: 72px; padding-top: 80px; padding-bottom: 96px; }
+  .portrait img, .portrait .fallback { border-radius: 3px; box-shadow: 0 0 0 1px rgba(233,220,198,0.18); }
+  .story p { font-size: 1.2rem; line-height: 1.62; }
+  .story strong { color: var(--sand); font-weight: 700; }
+
+  .page-head div { padding-top: 76px; padding-bottom: 64px; }
+  .page-head h1 { font-size: clamp(3rem, 6vw, 4.8rem); line-height: 1; }
+  .page-head p { color: var(--sand); font-size: 1.2rem; margin-top: 14px; }
+
+  main { max-width: none; padding: 0; }
+  section.block { max-width: 1100px; margin: 0 auto; padding: 88px 32px; }
+  .band { background: var(--stone); }
+  .block > h2 { font-size: 2.6rem; }
+
+  .paper { padding: 22px 16px; margin: 0 -16px; border-radius: 3px; transition: background-color 200ms ease; }
+  .paper:hover { background: rgba(29,92,88,0.06); }
+  .band .paper:hover { background: #ffffff; }
+  .paper h4 a { text-decoration-color: rgba(43,29,21,0.22); }
+  .paper:hover h4 a { color: var(--teal); text-decoration-color: var(--teal); }
+  .paper .yr { transition: color 200ms ease; }
+  .paper:hover .yr { color: var(--teal); }
+  .more a, .lede a, .row a { color: var(--brown); }
+  .more a:hover, .row a:hover, .contact a:hover { color: var(--teal); text-decoration-color: var(--teal); }
+  .row { transition: background-color 200ms ease; }
+
+  footer { border-top: 1px solid rgba(233,220,198,0.14); }
+  footer div { padding-top: 34px; padding-bottom: 34px; }
+
+  /* one orchestrated entrance on load */
+  @media (prefers-reduced-motion: no-preference) {
+    .rise { animation: rise 380ms cubic-bezier(.2,.7,.2,1) both; }
+    .rise.d1 { animation-delay: 60ms; } .rise.d2 { animation-delay: 120ms; } .rise.d3 { animation-delay: 180ms; } .rise.d4 { animation-delay: 240ms; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    .circled path { stroke-dasharray: 260; stroke-dashoffset: 260; animation: draw 400ms ease-out 900ms forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    @view-transition { navigation: none; }
+    .nav-links a::after, .paper, .row, .paper .yr { transition: none; }
+  }
+  @media (max-width: 860px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 32px; padding-top: 40px; }
+    section.block { padding: 60px 22px; }
+    .paper { margin: 0 -10px; padding: 18px 10px; }
+  }
+
+  .gapchart { margin: 28px 0 0; position: relative; }
+  .gc-plot svg { display: block; width: 100%; height: auto; font-family: var(--serif); }
+  .gc-plot .lbl { font-size: 13px; fill: var(--muted); }
+  .gc-plot .tick { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+  .gc-plot .grid { stroke: #d7dcda; stroke-width: 1; }
+  .gc-plot .bar { fill: var(--teal); }
+  .gc-plot .row:hover .bar, .gc-plot .row:focus .bar { fill: var(--brown); }
+  .gc-plot .row:hover .lbl, .gc-plot .row:focus .lbl { fill: var(--text); font-weight: 700; }
+  .gc-plot .row { cursor: default; outline: none; }
+  .gc-plot .ref { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
+  .gc-plot .refl { font-size: 13px; fill: var(--muted); }
+  .gc-tip { position: absolute; pointer-events: none; background: var(--brown); color: #fff; padding: 8px 12px; border-radius: 3px; font-size: 0.95rem; line-height: 1.35; white-space: nowrap; }
+  .gc-tip b { color: var(--sand); }
+  .gapchart figcaption { color: var(--muted); font-size: 0.95rem; margin-top: 12px; max-width: 70ch; }
+  .gc-table { margin-top: 18px; }
+  .gc-table summary { cursor: pointer; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; }
+  .gc-table table { border-collapse: collapse; margin-top: 8px; font-variant-numeric: tabular-nums; }
+  .gc-table th, .gc-table td { text-align: left; padding: 6px 24px 6px 0; border-bottom: 1px solid #d7dcda; }
 </style>
 </head>
 <body>
@@ -172,7 +280,7 @@
 <section class="page-head">
   <div>
     <h1>Research</h1>
-    <p>Education policy, human capital, and poverty in Sub-Saharan Africa, with a focus on Nigeria.</p>
+    <p>Human capital policy, labour markets, and welfare in Africa and around the world.</p>
   </div>
 </section>
 
@@ -255,9 +363,61 @@
     </div>
   </section>
 
+<div class="band"><section class="block" id="data">
+    <h2>Behind the numbers</h2>
+    <div>
+      <p class="lede">Before Nigeria's 1999 Universal Basic Education reform, access to schooling differed sharply across states. My UBE paper measures that gap as the share of women aged 28 to 49 with no secondary education in the 2003 Nigeria DHS, and uses it as the intensity of the reform. Hover over a state to see its value.</p>
+      <figure class="gapchart" aria-labelledby="gap-cap">
+        <div class="gc-plot" id="gap-plot" role="img" aria-label="Horizontal bar chart of the pre-reform schooling gap for 37 Nigerian states, from 0.299 in Lagos to 1.000 in Jigawa, Sokoto and Zamfara. Median 0.754."></div>
+        <div class="gc-tip" id="gap-tip" hidden></div>
+        <figcaption id="gap-cap">Pre-reform schooling gap by state, 2003 Nigeria DHS. Source: Table A1 of the working paper. Cell sizes are small in some states, so read individual values with caution.</figcaption>
+      </figure>
+      <details class="gc-table">
+        <summary>View as a table</summary>
+        <table><thead><tr><th>State</th><th>Schooling gap</th><th>DHS women (N)</th></tr></thead><tbody><tr><td>Jigawa</td><td>1.000</td><td>111</td></tr><tr><td>Sokoto</td><td>1.000</td><td>55</td></tr><tr><td>Zamfara</td><td>1.000</td><td>73</td></tr><tr><td>Bauchi</td><td>0.979</td><td>240</td></tr><tr><td>Kebbi</td><td>0.958</td><td>71</td></tr><tr><td>Yobe</td><td>0.919</td><td>62</td></tr><tr><td>Ebonyi</td><td>0.905</td><td>74</td></tr><tr><td>Kano</td><td>0.893</td><td>205</td></tr><tr><td>Taraba</td><td>0.886</td><td>70</td></tr><tr><td>Niger</td><td>0.871</td><td>101</td></tr><tr><td>Katsina</td><td>0.870</td><td>138</td></tr><tr><td>Nasarawa</td><td>0.851</td><td>47</td></tr><tr><td>Gombe</td><td>0.847</td><td>85</td></tr><tr><td>Adamawa</td><td>0.825</td><td>103</td></tr><tr><td>Benue</td><td>0.781</td><td>137</td></tr><tr><td>Plateau</td><td>0.764</td><td>106</td></tr><tr><td>Kaduna</td><td>0.754</td><td>191</td></tr><tr><td>FCT Abuja</td><td>0.737</td><td>19</td></tr><tr><td>Akwa Ibom</td><td>0.736</td><td>72</td></tr><tr><td>Borno</td><td>0.733</td><td>120</td></tr><tr><td>Ondo</td><td>0.714</td><td>56</td></tr><tr><td>Enugu</td><td>0.710</td><td>131</td></tr><tr><td>Bayelsa</td><td>0.704</td><td>27</td></tr><tr><td>Ogun</td><td>0.699</td><td>83</td></tr><tr><td>Kogi</td><td>0.691</td><td>81</td></tr><tr><td>Osun</td><td>0.630</td><td>54</td></tr><tr><td>Edo</td><td>0.623</td><td>61</td></tr><tr><td>Kwara</td><td>0.585</td><td>65</td></tr><tr><td>Abia</td><td>0.559</td><td>68</td></tr><tr><td>Cross River</td><td>0.554</td><td>56</td></tr><tr><td>Ekiti</td><td>0.541</td><td>37</td></tr><tr><td>Oyo</td><td>0.515</td><td>97</td></tr><tr><td>Anambra</td><td>0.500</td><td>122</td></tr><tr><td>Delta</td><td>0.488</td><td>84</td></tr><tr><td>Rivers</td><td>0.389</td><td>108</td></tr><tr><td>Imo</td><td>0.389</td><td>95</td></tr><tr><td>Lagos</td><td>0.299</td><td>174</td></tr></tbody></table>
+      </details>
+    </div>
+  </section></div>
+
 </main>
 
-<footer><div>© <span id="yr">2026</span> Ndubuisi J. Ezenwa</div></footer>
+<footer><div class="foot">
+  <span>© <span id="yr">2026</span> Ndubuisi J. Ezenwa, Oregon State University</span>
+  <span class="foot-links"><a href="mailto:ezenwan@oregonstate.edu">ezenwan@oregonstate.edu</a><a href="https://www.linkedin.com/in/ezenwa-ndubuisi/">LinkedIn</a><a href="Ezenwa_CV%20(3).pdf">CV (PDF)</a></span>
+</div></footer>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script>
+(function(){
+  var rows=[["Jigawa",1.0,111],["Sokoto",1.0,55],["Zamfara",1.0,73],["Bauchi",0.979,240],["Kebbi",0.958,71],["Yobe",0.919,62],["Ebonyi",0.905,74],["Kano",0.893,205],["Taraba",0.886,70],["Niger",0.871,101],["Katsina",0.87,138],["Nasarawa",0.851,47],["Gombe",0.847,85],["Adamawa",0.825,103],["Benue",0.781,137],["Plateau",0.764,106],["Kaduna",0.754,191],["FCT Abuja",0.737,19],["Akwa Ibom",0.736,72],["Borno",0.733,120],["Ondo",0.714,56],["Enugu",0.71,131],["Bayelsa",0.704,27],["Ogun",0.699,83],["Kogi",0.691,81],["Osun",0.63,54],["Edo",0.623,61],["Kwara",0.585,65],["Abia",0.559,68],["Cross River",0.554,56],["Ekiti",0.541,37],["Oyo",0.515,97],["Anambra",0.5,122],["Delta",0.488,84],["Rivers",0.389,108],["Imo",0.389,95],["Lagos",0.299,174]];
+  var W=760, rowH=20, top=26, left=110, right=40, H=top+rows.length*rowH+8, pw=W-left-right;
+  var x=function(v){return left+v*pw;};
+  var s='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg">';
+  [0,0.25,0.5,0.75,1].forEach(function(t){ s+='<line class="grid" x1="'+x(t)+'" x2="'+x(t)+'" y1="'+(top-6)+'" y2="'+(H-6)+'"/><text class="tick" x="'+x(t)+'" y="14" text-anchor="middle">'+t.toFixed(2)+'</text>'; });
+  rows.forEach(function(r,i){
+    var y=top+i*rowH, w=Math.max(1,x(r[1])-left), h=12, by=y+(rowH-h)/2, rr=Math.min(4,w);
+    var d='M'+left+' '+by+'H'+(left+w-rr)+'Q'+(left+w)+' '+by+' '+(left+w)+' '+(by+rr)+'V'+(by+h-rr)+'Q'+(left+w)+' '+(by+h)+' '+(left+w-rr)+' '+(by+h)+'H'+left+'Z';
+    s+='<g class="row" tabindex="0" data-i="'+i+'" aria-label="'+r[0]+': '+r[1].toFixed(3)+'"><rect x="0" y="'+y+'" width="'+W+'" height="'+rowH+'" fill="transparent"/><text class="lbl" x="'+(left-10)+'" y="'+(y+14)+'" text-anchor="end">'+r[0]+'</text><path class="bar" d="'+d+'"/></g>';
+  });
+  var mx=x(0.754);
+  s+='<line class="ref" x1="'+mx+'" x2="'+mx+'" y1="'+(top-6)+'" y2="'+(H-6)+'"/><text class="refl" x="'+(mx+6)+'" y="'+(H-10)+'">Median 0.754</text></svg>';
+  var plot=document.getElementById('gap-plot'), tip=document.getElementById('gap-tip'), fig=plot.parentNode;
+  plot.innerHTML=s;
+  function show(g,ev){
+    var r=rows[+g.getAttribute('data-i')];
+    tip.innerHTML='<b>'+r[0]+'</b><br>Schooling gap '+r[1].toFixed(3)+'<br>'+r[2]+' DHS women';
+    tip.hidden=false;
+    var fb=fig.getBoundingClientRect(), gb=g.getBoundingClientRect(), svgb=plot.getBoundingClientRect();
+    var barEnd=svgb.left+(x(r[1])/W)*svgb.width;
+    var lx=Math.min(barEnd-fb.left+12, fb.width-tip.offsetWidth-4);
+    tip.style.left=lx+'px'; tip.style.top=(gb.top-fb.top-tip.offsetHeight/2+gb.height/2)+'px';
+  }
+  plot.querySelectorAll('.row').forEach(function(g){
+    g.addEventListener('mouseenter',function(e){show(g,e);});
+    g.addEventListener('focus',function(e){show(g,e);});
+    g.addEventListener('mouseleave',function(){tip.hidden=true;});
+    g.addEventListener('blur',function(){tip.hidden=true;});
+  });
+})();
+</script>
 </body>
 </html>
