@@ -241,6 +241,12 @@
     section.block { padding: 60px 22px; }
     .paper { margin: 0 -10px; padding: 18px 10px; }
   }
+  .portrait img, .news-item img { height: auto; }
+  @media (min-width: 861px) {
+    .hero-inner { align-items: stretch; }
+    .portrait { display: flex; }
+    .portrait img { height: 100%; min-height: 560px; aspect-ratio: auto; object-fit: cover; object-position: center 30%; }
+  }
 </style>
 </head>
 <body>
